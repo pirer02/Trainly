@@ -13,3 +13,12 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Claves de Firebase (nunca subir)
+google-services.json
+GoogleService-Info.plist
+*.jks
+*.keystore
+.env
+.idea/
+app/.idea/

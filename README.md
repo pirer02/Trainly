@@ -33,4 +33,7 @@ Puedes obtener el ejecutable compilado listo para instalar y probar directamente
 
 Para clonar de forma local y explorar el código fuente:
 ```bash
-git clone [https://github.com/pirer02/Trainly.git](https://github.com/pirer02/Trainly.git)
+git clone https://github.com/pirer02/Trainly.git
+```
+
+> **Nota:** La aplicación usa Firebase. Por seguridad, el archivo `app/google-services.json` no está en el repositorio: para compilarla necesitas tu propio proyecto de Firebase y colocar ahí tu `google-services.json`.
